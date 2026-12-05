@@ -1,0 +1,25 @@
+{
+  "name": "riuma-filedrop",
+  "version": "1.0.0",
+  "description": "Riuma FileDrop - Simple, private, and temporary local file sharing (Drop. Scan. Share.)",
+  "private": true,
+  "scripts": {
+    "server": "node server/src/server.js",
+    "client": "npm.cmd --prefix client run dev",
+    "dev": "concurrently \"node server/src/server.js\" \"npm.cmd --prefix client run dev\"",
+    "build:client": "npm.cmd --prefix client run build",
+    "start": "node server/src/server.js"
+  },
+  "keywords": [
+    "file-sharing",
+    "local-network",
+    "qr-code",
+    "airdrop",
+    "riuma"
+  ],
+  "author": "Riuma",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
